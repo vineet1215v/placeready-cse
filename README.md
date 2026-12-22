@@ -1,7 +1,7 @@
 # PlaceReady CSE — Free ATS Keyword Checker & Offline Placement Suite
 
 Try the **100% browser-based mini ATS Keyword Checker** live (zero login, zero upload):
-**Live Demo:** https://vineet1215v.github.io/placeready-cse/
+**Live Demo:** https://placeready-cse.vercel.app/
 
 ![PlaceReady CSE Cover](./assets/cover-suite-1280x720.png)
 
