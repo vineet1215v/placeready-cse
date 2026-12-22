@@ -25,4 +25,4 @@ Built for B.Tech CSE / IT students preparing for campus & off-campus drives — 
 |---|---|
 | ![JD Auditor](./assets/preview-auditor.png) | ![DSA Patterns](./assets/preview-dsa.png) |
 
-*(Replace checkout links in `index.html` with your live Topmate product URLs to start accepting UPI payments.)*
+*(Download the complete offline suite via UPI at [topmate.io/placeready](https://topmate.io/placeready).)*
