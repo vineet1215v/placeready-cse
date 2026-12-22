@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlaceReady CSE — Lifetime Offline Placement &amp; ATS Suite</title>
+  <meta name="description" content="100% offline ATS Resume Builder, JD Keyword Auditor, 100 DSA Patterns, 100 Core CS Flashcards & Quiz, 12 Project Blueprints, HR Templates & 30-Day Placement Plan for B.Tech CSE students. One-time ₹199." />
+  <meta property="og:title" content="PlaceReady CSE — Lifetime Offline Placement & ATS Suite" />
+  <meta property="og:description" content="Try the free mini ATS keyword checker & unlock the complete offline CSE placement suite for a one-time ₹199." />
+  <meta property="og:image" content="./assets/cover-suite-1280x720.png" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{--bg:#0b1020;--card:#121931;--card2:#182140;--border:#243055;--text:#eef2ff;--muted:#a3afd0;--accent:#6366f1;--accent2:#8b5cf6;--green:#10b981;--amber:#f59e0b;--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(circle at 20% 0%,#1e1b4b 0%,#0b1020 42%,#070b16 100%);color:var(--text);font-family:var(--font);line-height:1.55;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px}
+    .logo-b{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#4f46e5,#7c3aed);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:14.5px;cursor:pointer;border:1px solid transparent;transition:all .16s ease}
+    .btn-primary{background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;box-shadow:0 10px 28px rgba(79,70,229,.35)}
+    .btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .btn-ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#fff}
+    .btn-ghost:hover{background:rgba(255,255,255,.12)}
+    .btn-sm{padding:8px 14px;font-size:13px;border-radius:8px}
+    header.hero{text-align:center;padding:64px 0 42px}
+    .pill{display:inline-block;padding:5px 13px;border-radius:99px;background:rgba(99,102,241,.18);border:1px solid rgba(99,102,241,.4);color:#c7d2fe;font-size:12px;font-weight:700;margin-bottom:16px}
+    h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:0 auto 16px;max-width:820px;font-weight:850;letter-spacing:-.025em}
+    .grad{background:linear-gradient(90deg,#818cf8,#c084fc,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:16.5px}
+    .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .trust{margin-top:16px;font-size:12.5px;color:#8fa0c7}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 54px}
+    .stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;text-align:center}
+    .stat strong{display:block;font-size:28px;font-weight:850;color:#fff}
+    .stat span{font-size:12.5px;color:var(--muted)}
+    section{padding:36px 0}
+    h2.sec{font-size:28px;text-align:center;margin:0 0 8px;font-weight:800}
+    p.sec-sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:600px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+    .card h3{margin:8px 0 6px;font-size:16px}
+    .card p{margin:0;color:var(--muted);font-size:13.5px}
+    .shot{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+    .shot img{width:100%;display:block}
+    .shot div{padding:10px 14px;font-size:12.5px;font-weight:650;color:#cbd5f5;border-top:1px solid var(--border)}
+    .ico{width:38px;height:38px;border-radius:10px;background:rgba(99,102,241,.16);color:#a5b4fc;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px}
+    /* Free interactive demo box */
+    .demo-box{background:var(--card);border:1px solid rgba(99,102,241,.4);border-radius:16px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+    textarea{width:100%;background:#0b1020;border:1px solid var(--border);color:var(--text);border-radius:10px;padding:11px;font-family:inherit;font-size:13px;resize:vertical}
+    label{display:block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:6px}
+    .chip{display:inline-block;padding:3px 9px;border-radius:99px;font-size:11.5px;font-weight:700;margin:2px}
+    .chip-g{background:rgba(16,185,129,.16);color:#34d399}
+    .chip-a{background:rgba(245,158,11,.16);color:#fbbf24}
+    /* Pricing */
+    .price-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+    .price-card.featured{border:2px solid var(--accent);background:linear-gradient(180deg,rgba(79,70,229,.14) 0%,var(--card) 55%)}
+    .price{font-size:38px;font-weight:900;margin:6px 0}
+    .price small{font-size:14px;color:var(--muted);font-weight:500}
+    ul.feats{margin:14px 0 22px;padding:0;list-style:none;font-size:13.5px;color:#dbe2f7;flex:1}
+    ul.feats li{padding:5px 0;display:flex;gap:8px}
+    ul.feats li::before{content:"✓";color:var(--green);font-weight:800}
+    details{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:14px 16px;margin-bottom:10px}
+    summary{cursor:pointer;font-weight:700;font-size:14px}
+    details p{margin:8px 0 0;color:var(--muted);font-size:13.5px}
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;text-align:center;color:var(--muted);font-size:12.5px;margin-top:30px}
+    @media(max-width:820px){.stats,.grid-3,.grid-2{grid-template-columns:1fr}.hero{padding:42px 0 28px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="logo"><div class="logo-b">PR</div>PlaceReady CSE</div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a href="#demo" class="btn btn-ghost btn-sm">Try Free Checker</a>
+        <a href="#pricing" class="btn btn-primary btn-sm">Get Suite — ₹199</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="pill">One-Time UPI Payment • Lifetime Offline Access • No Subscriptions</div>
+      <h1>Stop Paying Monthly for <span class="grad">Placement Prep &amp; ATS Tools</span></h1>
+      <p class="lead">One lightweight offline app that opens right in your browser. Build single-column ATS resumes, audit JDs, master 100 DSA patterns, drill 100 Core CS flashcards, and prep HR + Viva Q&amp;As — forever.</p>
+      <div class="cta-row">
+        <a id="heroBuyBtn" href="https://topmate.io/YOUR_USERNAME" target="_blank" rel="noopener" class="btn btn-primary">Download Full Suite — ₹199</a>
+        <a href="#demo" class="btn btn-ghost">Try Free ATS Demo ↓</a>
+      </div>
+      <div class="trust">Instant ZIP Download via UPI (GPay / PhonePe / Paytm) • Works on Windows, Mac &amp; Linux • Zero Login</div>
+    </header>
+
+    <div class="stats">
+      <div class="stat"><strong>100</strong><span>DSA Problems + 14 Code Patterns</span></div>
+      <div class="stat"><strong>100</strong><span>Core CS Flashcards + Quiz Mode</span></div>
+      <div class="stat"><strong>12</strong><span>Project Blueprints + 60 Viva Q&amp;As</span></div>
+      <div class="stat"><strong>₹0/mo</strong><span>Offline Forever — No Expiry</span></div>
+    </div>
+
+    <section id="inside">
+      <h2 class="sec">Everything Inside One Clean App</h2>
+      <p class="sec-sub">No scattered PDFs, no expired Google Drive links, no ₹299/month subscriptions.</p>
+      <div class="grid-3">
+        <div class="card"><div class="ico">▤</div><h3>ATS Resume Forge</h3><p>Single-column parser-safe resume builder with 3 fresher presets (SDE, AI/ML, Full-Stack), live preview, 1-click PDF print, Word (.doc) export &amp; Overleaf LaTeX template.</p></div>
+        <div class="card"><div class="ico">◎</div><h3>JD Keyword Auditor</h3><p>Paste any job description to get your 0–100 score, missing keywords, action-verb audit, quantified-impact check, and cliché warnings — 100% locally.</p></div>
+        <div class="card"><div class="ico">⟁</div><h3>100 DSA Pattern Sheet</h3><p>14 reusable patterns with C++ &amp; Python code templates, difficulty/track filters, mastery status tracker, complexity notes &amp; personal problem notes.</p></div>
+        <div class="card"><div class="ico">⬡</div><h3>Core CS &amp; SQL Hub</h3><p>100 concise Q&amp;As across OS, DBMS/SQL, Computer Networks, OOPs/SOLID &amp; System Design Basics — with Flashcard Flip mode, Mock Quiz &amp; SQL window queries.</p></div>
+        <div class="card"><div class="ico">⌘</div><h3>Projects &amp; Viva Lab</h3><p>12 resume-ready CSE project blueprints with architecture, DB schema, copyable resume bullets, 60 tricky viva defense Q&amp;As &amp; a GitHub README.md generator.</p></div>
+        <div class="card"><div class="ico">✉</div><h3>HR, Outreach &amp; 30-Day Plan</h3><p>25 STAR behavioral answers, 12 live-fillable LinkedIn/email referral templates, 8 GD topics, aptitude formula sheets &amp; an interactive 30-day checklist.</p></div>
+      </div>
+    </section>
+
+    <section id="previews">
+      <h2 class="sec">See Inside the App</h2>
+      <p class="sec-sub">Real screenshots from the offline PlaceReady CSE suite — zero fluff, clean developer UI.</p>
+      <div class="grid-2">
+        <div class="shot"><img src="./assets/preview-dashboard.png" alt="PlaceReady CSE Dashboard" loading="lazy" /><div>Dashboard — Readiness Score &amp; Pattern Snapshot</div></div>
+        <div class="shot"><img src="./assets/preview-resume.png" alt="ATS Resume Forge Builder" loading="lazy" /><div>ATS Resume Forge — Single-Column Live Preview &amp; PDF/DOC Export</div></div>
+        <div class="shot"><img src="./assets/preview-auditor.png" alt="JD Keyword Auditor" loading="lazy" /><div>JD Keyword Auditor — 0–100 Score, Missing Keywords &amp; Hygiene</div></div>
+        <div class="shot"><img src="./assets/preview-dsa.png" alt="100 DSA Patterns Sheet" loading="lazy" /><div>100 DSA Patterns — C++/Python Templates, Filters &amp; Notes</div></div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <h2 class="sec">Try the Free Mini ATS Keyword Checker</h2>
+      <p class="sec-sub">Runs 100% inside your browser right now — nothing is uploaded anywhere.</p>
+      <div class="demo-box">
+        <div class="grid-2">
+          <div>
+            <label>Your Resume Skills / Bullets</label>
+            <textarea id="demoRes" rows="6">Built a full-stack campus portal using React, Node.js, Express, PostgreSQL, and Redis. Reduced p95 latency by 75% using indexing. Proficient in C++, Python, SQL, Git, DSA, and DBMS.</textarea>
+          </div>
+          <div>
+            <label>Target Job Description (JD)</label>
+            <textarea id="demoJd" rows="6">Hiring B.Tech CSE Fresher: Strong in DSA, Python or C++, SQL, PostgreSQL, REST API, React, Node.js, Docker, Linux, Git, AWS, and CI/CD pipelines.</textarea>
+          </div>
+        </div>
+        <div style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+          <button class="btn btn-primary btn-sm" id="runDemo">Check Keyword Match</button>
+          <div id="demoResult" style="font-size:14px;font-weight:700;"></div>
+        </div>
+        <div id="demoChips" style="margin-top:12px;"></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="sec">Simple One-Time Pricing</h2>
+      <p class="sec-sub">Pay less than one pizza — keep it for every campus &amp; off-campus drive.</p>
+      <div class="grid-2" style="max-width:780px;margin:0 auto;">
+        <div class="price-card">
+          <div style="font-weight:700;color:var(--muted);font-size:13px;">STARTER PACK</div>
+          <div class="price">₹99 <small>one-time</small></div>
+          <ul class="feats">
+            <li>Standalone ATS Resume Forge (Offline Web App)</li>
+            <li>3 CSE Fresher Presets (SDE, AI/ML, Full-Stack)</li>
+            <li>Live JD Keyword &amp; Bullet Auditor</li>
+            <li>PDF Print + Word (.doc) Export</li>
+            <li>Overleaf Single-Column LaTeX Template</li>
+          </ul>
+          <a id="buyForgeBtn" href="https://topmate.io/YOUR_USERNAME" target="_blank" rel="noopener" class="btn btn-ghost">Get Resume Forge — ₹99</a>
+        </div>
+        <div class="price-card featured">
+          <div style="font-weight:800;color:#a5b4fc;font-size:13px;">BEST VALUE • COMPLETE SUITE</div>
+          <div class="price">₹199 <small>one-time</small></div>
+          <ul class="feats">
+            <li>Everything inside ATS Resume Forge + LaTeX</li>
+            <li>100 DSA Problems &amp; 14 C++/Python Templates</li>
+            <li>100 Core CS Flashcards + Mock Quiz + SQL Sheet</li>
+            <li>12 Project Blueprints + 60 Viva Q&amp;As + README Gen</li>
+            <li>25 HR STAR Answers + 12 Outreach Templates + 8 GD</li>
+            <li>30-Day Interactive Plan + Aptitude Formulas</li>
+          </ul>
+          <a id="buySuiteBtn" href="https://topmate.io/YOUR_USERNAME" target="_blank" rel="noopener" class="btn btn-primary">Get Complete Suite — ₹199</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="sec">Quick FAQ</h2>
+      <div style="max-width:760px;margin:0 auto;">
+        <details><summary>Does this require an internet connection or login?</summary><p>No! Unzip the folder and double-click <code>index.html</code>. It runs 100% offline in Chrome, Edge, Firefox, or Safari. Your progress and resume drafts stay privately on your own computer.</p></details>
+        <details><summary>Does it expire after 14 or 45 days like other resume tools?</summary><p>Never. One-time payment, lifetime offline copy.</p></details>
+        <details><summary>How do I get the download after paying via UPI?</summary><p>Instant automated download right after checkout on Topmate (and an email receipt with the backup link).</p></details>
+      </div>
+    </section>
+
+    <footer>
+      PlaceReady CSE • Built for B.Tech CSE &amp; IT students preparing for campus &amp; off-campus drives.<br/>
+      Personal study license. Questions? Contact via checkout page.
+    </footer>
+  </div>
+
+  <script>
+    /* ============================================================
+       OWNER CONFIG: Replace these 2 URLs after uploading on Topmate
+       ============================================================ */
+    const SUITE_CHECKOUT_URL = "https://topmate.io/YOUR_USERNAME";
+    const FORGE_CHECKOUT_URL = "https://topmate.io/YOUR_USERNAME";
+    document.getElementById("heroBuyBtn").href = SUITE_CHECKOUT_URL;
+    document.getElementById("buySuiteBtn").href = SUITE_CHECKOUT_URL;
+    document.getElementById("buyForgeBtn").href = FORGE_CHECKOUT_URL;
+
+    const DICT = ["python","java","c++","javascript","typescript","sql","mysql","postgresql","mongodb","redis","react","node.js","express","fastapi","django","spring","rest","api","docker","kubernetes","aws","azure","gcp","linux","git","github","ci/cd","dsa","dbms","os","oop","microservices","caching","indexing","pandas","numpy","xgboost","pytorch","rag"];
+    function runMiniAudit() {
+      const r = document.getElementById("demoRes").value.toLowerCase();
+      const j = document.getElementById("demoJd").value.toLowerCase();
+      const esc = s => s.replace(/[<>&]/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
+      const has = (txt, k) => new RegExp(`(^|[^a-z0-9+#.])${k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}([^a-z0-9+#.]|$)`,'i').test(txt);
+      const targets = DICT.filter(k => has(j, k));
+      const matched = targets.filter(k => has(r, k));
+      const missing = targets.filter(k => !has(r, k));
+      const pct = targets.length ? Math.round((matched.length / targets.length) * 100) : 0;
+      document.getElementById("demoResult").innerHTML = `Keyword Match: <span style="color:${pct>=70?'#34d399':'#fbbf24'};font-size:18px;">${pct}%</span> (${matched.length}/${targets.length})`;
+      document.getElementById("demoChips").innerHTML =
+        matched.map(k => `<span class="chip chip-g">✓ ${esc(k)}</span>`).join("") +
+        missing.map(k => `<span class="chip chip-a">+ Missing: ${esc(k)}</span>`).join("") +
+        `<div style="margin-top:10px;font-size:12.5px;color:#9aa6c4;">Full Suite adds action-verb audit, quantified metrics check, weak-phrase detection, live single-column resume builder &amp; PDF/Word/LaTeX export.</div>`;
+    }
+    document.getElementById("runDemo").onclick = runMiniAudit;
+    runMiniAudit();
+  </script>
+</body>
+</html>
